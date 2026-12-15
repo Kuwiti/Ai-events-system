@@ -1,0 +1,49 @@
+{
+  "name": "aasu-ai-club-events",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1",
+    "check": "tsc --noEmit",
+    "db:migrate": "node --env-file-if-exists=.env.local scripts/migrate.mjs",
+    "worker:cron": "node --env-file-if-exists=.env.local scripts/worker-cron.mjs",
+    "staff:invite": "node --env-file-if-exists=.env.local scripts/invite.mjs",
+    "local": "node scripts/local.mjs",
+    "test": "node --test tests/release.test.mjs",
+    "test:local": "node scripts/local.mjs --test --built"
+  },
+  "dependencies": {
+    "@fontsource-variable/noto-sans": "^5.2.10",
+    "@fontsource-variable/noto-sans-arabic": "^5.2.6",
+    "@sparticuz/chromium": "^149.0.0",
+    "@tailwindcss/postcss": "^4.1.0",
+    "@zxing/browser": "^0.1.5",
+    "csv-parse": "^7.0.3",
+    "lucide-react": "^0.575.0",
+    "next": "^16.1.0",
+    "pg": "^8.16.0",
+    "playwright-core": "^1.58.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "sharp": "^0.35.6",
+    "svix": "^1.84.0",
+    "tailwindcss": "^4.1.0",
+    "zod": "^4.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/pg": "^8.15.0",
+    "@types/qrcode": "^1.5.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "embedded-postgres": "18.7.0-beta.19",
+    "typescript": "^5.9.0"
+  }
+}
